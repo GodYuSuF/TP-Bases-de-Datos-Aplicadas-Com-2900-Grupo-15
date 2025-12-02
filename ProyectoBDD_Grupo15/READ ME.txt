@@ -1,0 +1,8 @@
+Integrante: Agustín Nicolás Lorenzana 
+DNI: 46418936
+GitHub: GodYuSuF
+
+Aclaraciones: 
+- Los archivos SQL tienen una ruta de archivo base con la que estuve practicando. Se debe cambiar la ruta base para que funcione correctamente.
+- Trabaje con los archivos brindados en miel, por lo que el formato debería respetarse para archivos similares con datos nuevos.
+- Adjunto el DER en formato jpg. También se encuentra en el pdf final 
